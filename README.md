@@ -14,6 +14,10 @@
 - **効果音** — Web Audio API 生成（音声ファイル不要）。ヘッダーの ♪ でオン/オフ
 - **テンキー / キーボード入力** — 数字キー・Enter（解答）・Backspace（削除）対応
 
+## Demo
+
+[フラッシュ暗算道場 — FLASH ANZAN DOJO](https://sgtao.github.io/flash-anzan-dojo/)
+
 ## Usage as Local Service
 
 ```bash
