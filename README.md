@@ -1,8 +1,7 @@
-# 🧮 フラッシュ暗算道場 — FLASH ANZAN DOJO
+# flash-anzan-dojo
+**🧮 フラッシュ暗算道場 — FLASH ANZAN DOJO**
 
-フラッシュ暗算のトレーニングアプリ。フラッシュ暗算検定に準拠した級体系（20級 〜 1級 〜 十段）で、初心者から上級者まで段階的にステップアップできます。
-
-React + Vite 製。GitHub Pages でそのまま公開できます。
+フラッシュ暗算のトレーニングアプリ。フラッシュ暗算検定に準拠した級体系（20級 〜 1級 〜 十段）で、初心者から上級者まで段階的にステップを準備。
 
 ## 機能
 
@@ -15,7 +14,7 @@ React + Vite 製。GitHub Pages でそのまま公開できます。
 - **効果音** — Web Audio API 生成（音声ファイル不要）。ヘッダーの ♪ でオン/オフ
 - **テンキー / キーボード入力** — 数字キー・Enter（解答）・Backspace（削除）対応
 
-## ローカルで動かす
+## Usage as Local Service
 
 ```bash
 npm install
@@ -23,27 +22,6 @@ npm run dev
 ```
 
 http://localhost:5173 で起動します。
-
-## GitHub Pages へのデプロイ
-
-GitHub Actions によるデプロイを同梱しています（`.github/workflows/deploy.yml`）。
-
-1. GitHub で新しいリポジトリを作成する（例: `flash-anzan-dojo`）
-2. このプロジェクトを push する
-
-   ```bash
-   git init
-   git add -A
-   git commit -m "Initial commit"
-   git branch -M main
-   git remote add origin https://github.com/<ユーザー名>/<リポジトリ名>.git
-   git push -u origin main
-   ```
-
-3. リポジトリの **Settings → Pages** を開き、**Source** を **GitHub Actions** に設定する
-4. push のたびに自動でビルド & デプロイされ、`https://<ユーザー名>.github.io/<リポジトリ名>/` で公開されます
-
-> `vite.config.js` の `base: './'` により相対パスでビルドされるため、リポジトリ名を変えても設定変更は不要です。
 
 ## 級体系（抜粋）
 
@@ -81,3 +59,12 @@ src/
 ## データについて
 
 記録・進捗はブラウザの `localStorage`（キー: `flash-anzan-dojo-v1`）にのみ保存されます。サーバー送信はありません。成績画面の「記録をリセット」で全消去できます。
+
+
+## ライセンス
+
+MIT license
+
+---
+
+🤖 Built with [Claude.ai](https://claude.ai/)
